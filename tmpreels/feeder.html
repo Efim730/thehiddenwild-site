@@ -1,6 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>feeder</title><body>loading…<script>
-(async()=>{const f=new URLSearchParams(location.search).get('f');
-try{const b=await fetch(f).then(r=>r.blob());document.body.textContent='sending '+b.size;
-window.opener.postMessage({__tt:1,blob:b,name:f.replace(/_tt\.mp4$/,'.mp4')},'https://www.tiktok.com');
-document.body.textContent='sent '+b.size;setTimeout(()=>window.close(),1500);}catch(e){document.body.textContent='error '+e;}})();
-</script>
